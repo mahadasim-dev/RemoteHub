@@ -89,7 +89,7 @@ export default function App() {
             </aside>
             <main className="flex-1 overflow-y-auto bg-gray-50 dark:bg-zinc-950 p-2 relative transition-colors duration-200">
                 <header className='h-12 shrink-0 px-4 -mx-2 -mt-2 flex items-center justify-end bg-gray-50 dark:bg-zinc-900 border-b border-zinc-200 dark:border-zinc-800'>
-                    <a href='https://tally.so/r/e5eDzE' target='_blank' rel='noopener noreferrer' className='rounded-lg px-3.5 py-1.5 text-sm font-medium text-white bg-brand-btn hover:bg-brand-btn-hover transition-all active:scale-95'>Feedback Form</a>
+                    <a href='https://tally.so/r/e5eDzE' target='_blank' rel='noopener noreferrer' className='rounded-lg px-3.5 py-1.5 text-sm font-medium text-white bg-brand-btn hover:bg-brand-btn-hover transition-all active:scale-95'>Give Feedback</a>
                 </header>
                 {activeTab === 'workspace' && <WorkspaceTab/>}
                 {activeTab === 'github' && <GithubTab/>}
