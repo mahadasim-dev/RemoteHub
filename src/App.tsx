@@ -34,7 +34,7 @@ export default function App() {
                             <h2 className="text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 flex items-center gap-2">
                                 <span className="font-black">●</span> RemoteHub
                             </h2>
-                            <p className="text-xs text-zinc-400 mt-0.5">Analyze my Portfolio</p>
+                            <p className="text-xs text-zinc-400 mt-0.5">Four-in-one Workplace</p>
                         </div>
                         <button onClick={toggleTheme} className="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:text-brand-teal dark:hover:text-orange-400 hover:scale-105 active:scale-95 transition-all duration-200 cursor-pointer shadow-sm border border-zinc-200/40 dark:border-zinc-700/50 flex items-center justify-center w-9 h-9" title={theme === 'dark' ? "Switch to Light Mode" : "Switch to Dark Mode"}>
                             {theme === 'dark' ? (
