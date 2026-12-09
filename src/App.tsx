@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { WorkspaceTab } from './components/workspace/WorkspaceTab';
 import { GithubTab } from './components/github/GithubTab';
 import { CurrencyTab } from './components/currency/CurrencyTab';
@@ -89,6 +90,7 @@ export default function App() {
                 {activeTab === 'currency' && <CurrencyTab/>}
                 {activeTab === 'dictionary' && <DictionaryTab/>}
             </main>
+            <Analytics />
         </div>
 );
 }
