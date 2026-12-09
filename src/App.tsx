@@ -79,13 +79,6 @@ export default function App() {
                         </button>
                     </nav>
                 </div>
-                <div className="border-t border-zinc-100 dark:border-zinc-800 pt-4 flex items-center gap-3 transition-colors duration-200">
-                    <div className="w-8 h-8 rounded-full bg-brand-teal dark:bg-orange-600 flex items-center justify-center font-bold text-white text-xs shadow-sm">MA</div>
-                    <div className="flex flex-col min-w-0">
-                        <p className="text-xs font-semibold text-zinc-800 dark:text-zinc-200 truncate">Junior Developer</p>
-                        <p className="text-[10px] text-zinc-400 font-medium tracking-wide">Active</p>
-                    </div>
-                </div>
             </aside>
             <main className="flex-1 overflow-y-auto bg-gray-50 dark:bg-zinc-950 p-2 relative transition-colors duration-200">
                 <header className='h-12 shrink-0 px-4 -mx-2 -mt-2 flex items-center justify-end bg-gray-50 dark:bg-zinc-900 border-b border-zinc-200 dark:border-zinc-800'>
